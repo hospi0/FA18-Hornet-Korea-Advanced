@@ -37,11 +37,15 @@
 - 창 모드를 넣었고, 비행 중에도 다른 창으로 나갈 수 있습니다.
 
 ### 조종석
+![계기와 HUD가 작동하는 3D 조종석](images/cockpit-3d.png)
+
 - 계기와 HUD의 글자와 선을 화면 해상도에 맞춰 선명하게 그립니다.
 - 3D 조종석에서 계기판이 실제로 작동하고, HUD가 2D 조종석과 같은 기준으로 나옵니다.
 - 3D 조종석에서 시점을 앞뒤로 옮길 수 있고, TrackIR 머리 추적을 지원합니다.
 
 ### 한글화
+![한글 메뉴와 자막이 나오는 훈련 동영상](images/training-video.png)
+
 - 조종석에 들어가기 전의 메뉴, 설정, 임무 이름, 브리핑, 결과 글을 한글화했습니다.
 - 훈련 동영상 63편에 한글 자막을 넣었습니다.
 - 설치할 때 English를 고르면 영문으로 나옵니다.
@@ -111,11 +115,15 @@ The files are not signed, so Windows may show "Windows protected your PC". Click
 - Window mode, and you can switch to other windows during a flight.
 
 ### Cockpit
+![3D cockpit with working instruments and HUD](images/cockpit-3d.png)
+
 - Text and lines on the instruments and HUD are drawn sharply at your screen resolution.
 - The instrument panel works in the 3D cockpit, and the HUD lines up the same way as in the 2D cockpit.
 - You can move the view forward and back in the 3D cockpit, and TrackIR head tracking is supported.
 
 ### Korean translation (optional)
+![Training movie with Korean menus and subtitles](images/training-video.png)
+
 - Menus, settings, mission names, briefings and debriefings are translated, up to the point where you enter the cockpit.
 - All 63 training movies have Korean subtitles.
 
