@@ -1,10 +1,10 @@
-# F/A-18 코리아 + 호넷 3.0 합본
+# FA18 Hornet Korea Advanced
 
 **[한국어](#한국어) | [English](#english)**
 
 # 한국어
 
-F/A-18 코리아(1997)와 F/A-18 호넷 3.0을 **게임 하나로 합치고**, 요즘 컴퓨터에 맞게 고친 뒤 한글화한 설치 프로그램입니다. dgVoodoo 같은 외부 프로그램은 필요 없습니다.
+**FA18 Hornet Korea Advanced**는 F/A-18 코리아(1997)와 F/A-18 호넷 3.0을 **게임 하나로 합치고**, 요즘 컴퓨터에 맞게 고친 뒤 한글화한 설치 프로그램입니다. dgVoodoo 같은 외부 프로그램은 필요 없습니다.
 
 게임 자체는 들어 있지 않습니다. **두 게임의 CD 이미지를 직접 가지고 계셔야 합니다.**
 
@@ -14,7 +14,7 @@ F/A-18 코리아(1997)와 F/A-18 호넷 3.0을 **게임 하나로 합치고**, �
 - 디스크 남은 공간 1GB (훈련 동영상을 빼면 550MB)
 
 ## 설치
-1. `FA18_Korea_Hornet_v0.9.zip`을 풀고 `FA18_Setup_v0.9.exe`를 실행해 언어를 고릅니다.
+1. `FA18_Hornet_Korea_Advanced_v1.0.zip`을 풀고 `FA18_Hornet_Korea_Advanced_Setup_v1.0.exe`를 실행해 언어를 고릅니다.
 2. 두 CD 이미지와 설치할 폴더를 고릅니다. 이미지는 창에 끌어다 놓아도 되고, 맞는 파일이면 ✔ 표시가 나옵니다.
 3. 훈련 동영상, 조이스틱 지원, 바탕 화면 바로 가기를 넣을지 고르고 설치합니다.
 4. 바로 가기나 설치 폴더의 `F18korea.exe`로 실행합니다.
@@ -78,7 +78,7 @@ F/A-18 코리아(1997)와 F/A-18 호넷 3.0을 **게임 하나로 합치고**, �
 
 # English
 
-This setup program **combines F/A-18 Korea (1997) and F/A-18 Hornet 3.0 into one game**, updates it for modern PCs, and adds an optional Korean translation. No external wrapper such as dgVoodoo is needed.
+**FA18 Hornet Korea Advanced** is a setup program that **combines F/A-18 Korea (1997) and F/A-18 Hornet 3.0 into one game**, updates it for modern PCs and adds an optional Korean translation. No external wrapper such as dgVoodoo is needed.
 
 The games themselves are not included. **You need your own CD images of both games.**
 
@@ -88,7 +88,7 @@ The games themselves are not included. **You need your own CD images of both gam
 - 1 GB of free disk space (550 MB without the training movies)
 
 ## Installing
-1. Unzip `FA18_Korea_Hornet_v0.9.zip`, run `FA18_Setup_v0.9.exe` and choose your language. Choose English to play in English.
+1. Unzip `FA18_Hornet_Korea_Advanced_v1.0.zip`, run `FA18_Hornet_Korea_Advanced_Setup_v1.0.exe` and choose your language. Choose English to play in English.
 2. Choose the two CD images and a folder to install to. You can also drag the images onto the window. A ✔ appears when a file is the right one.
 3. Choose whether to add the training movies, joystick support and a desktop shortcut, then install.
 4. Start the game from the shortcut, or run `F18korea.exe` in the game folder.
