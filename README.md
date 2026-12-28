@@ -14,7 +14,7 @@
 - 디스크 남은 공간 1GB (훈련 동영상을 빼면 550MB)
 
 ## 설치
-1. `FA18_Hornet_Korea_Advanced_v1.0.zip`을 풀고 `FA18_Hornet_Korea_Advanced_Setup_v1.0.exe`를 실행해 언어를 고릅니다.
+1. `FA18_Hornet_Korea_Advanced_v1.01.zip`을 풀고 `FA18_Hornet_Korea_Advanced_Setup_v1.01.exe`를 실행해 언어를 고릅니다.
 2. 두 CD 이미지와 설치할 폴더를 고릅니다. 이미지는 창에 끌어다 놓아도 되고, 맞는 파일이면 ✔ 표시가 나옵니다.
 3. 훈련 동영상, 조이스틱 지원, 바탕 화면 바로 가기를 넣을지 고르고 설치합니다.
 4. 바로 가기나 설치 폴더의 `F18korea.exe`로 실행합니다.
@@ -93,7 +93,7 @@ The games themselves are not included. **You need your own CD images of both gam
 - 1 GB of free disk space (550 MB without the training movies)
 
 ## Installing
-1. Unzip `FA18_Hornet_Korea_Advanced_v1.0.zip`, run `FA18_Hornet_Korea_Advanced_Setup_v1.0.exe` and choose your language. Choose English to play in English.
+1. Unzip `FA18_Hornet_Korea_Advanced_v1.01.zip`, run `FA18_Hornet_Korea_Advanced_Setup_v1.01.exe` and choose your language. Choose English to play in English.
 2. Choose the two CD images and a folder to install to. You can also drag the images onto the window. A ✔ appears when a file is the right one.
 3. Choose whether to add the training movies, joystick support and a desktop shortcut, then install.
 4. Start the game from the shortcut, or run `F18korea.exe` in the game folder.
