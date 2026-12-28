@@ -52,6 +52,7 @@
 
 ### 조이스틱 (고르신 경우)
 - 스틱과 스로틀처럼 장치가 여러 개여도 하나로 합쳐서 씁니다.
+- 러더 페달을 쓸 수 있습니다. 레이싱 페달도 왼쪽과 오른쪽 페달을 러더로 바꿔 씁니다.
 - `FA18ButtonMap.exe`에서 장치를 고르고 버튼마다 글쇠를 정할 수 있습니다.
 
 ## 사용법
@@ -129,6 +130,7 @@ The files are not signed, so Windows may show "Windows protected your PC". Click
 
 ### Joysticks (optional)
 - Several devices, such as a separate stick and throttle, work together as one.
+- Rudder pedals are supported. Racing pedals work too, with the left and right pedals acting as the rudder.
 - `FA18ButtonMap.exe` lets you choose your devices and assign a key to each button.
 
 ## How to use it
