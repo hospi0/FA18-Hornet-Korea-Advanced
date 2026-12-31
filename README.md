@@ -14,7 +14,7 @@
 - 디스크 남은 공간 1GB (훈련 동영상을 빼면 550MB)
 
 ## 설치
-1. `FA18_Hornet_Korea_Advanced_v1.01.zip`을 풀고 `FA18_Hornet_Korea_Advanced_Setup_v1.01.exe`를 실행해 언어를 고릅니다.
+1. `FA18_Hornet_Korea_Advanced_v1.02.zip`을 풀고 `FA18_Hornet_Korea_Advanced_Setup_v1.02.exe`를 실행해 언어를 고릅니다.
 2. 두 CD 이미지와 설치할 폴더를 고릅니다. 이미지는 창에 끌어다 놓아도 되고, 맞는 파일이면 ✔ 표시가 나옵니다.
 3. 훈련 동영상, 조이스틱 지원, 바탕 화면 바로 가기를 넣을지 고르고 설치합니다.
 4. 바로 가기나 설치 폴더의 `F18korea.exe`로 실행합니다.
@@ -52,6 +52,7 @@
 
 ### 조이스틱 (고르신 경우)
 - 스틱과 스로틀처럼 장치가 여러 개여도 하나로 합쳐서 씁니다.
+- 스로틀의 아이들과 애프터버너 자리를 레버의 걸림턱에 맞출 수 있습니다.
 - 러더 페달을 쓸 수 있습니다. 레이싱 페달도 왼쪽과 오른쪽 페달을 러더로 바꿔 씁니다.
 - `FA18ButtonMap.exe`에서 장치를 고르고 버튼마다 글쇠를 정할 수 있습니다.
 
@@ -93,7 +94,7 @@ The games themselves are not included. **You need your own CD images of both gam
 - 1 GB of free disk space (550 MB without the training movies)
 
 ## Installing
-1. Unzip `FA18_Hornet_Korea_Advanced_v1.01.zip`, run `FA18_Hornet_Korea_Advanced_Setup_v1.01.exe` and choose your language. Choose English to play in English.
+1. Unzip `FA18_Hornet_Korea_Advanced_v1.02.zip`, run `FA18_Hornet_Korea_Advanced_Setup_v1.02.exe` and choose your language. Choose English to play in English.
 2. Choose the two CD images and a folder to install to. You can also drag the images onto the window. A ✔ appears when a file is the right one.
 3. Choose whether to add the training movies, joystick support and a desktop shortcut, then install.
 4. Start the game from the shortcut, or run `F18korea.exe` in the game folder.
@@ -130,6 +131,7 @@ The files are not signed, so Windows may show "Windows protected your PC". Click
 
 ### Joysticks (optional)
 - Several devices, such as a separate stick and throttle, work together as one.
+- You can match idle and afterburner to the detents on your throttle.
 - Rudder pedals are supported. Racing pedals work too, with the left and right pedals acting as the rudder.
 - `FA18ButtonMap.exe` lets you choose your devices and assign a key to each button.
 
